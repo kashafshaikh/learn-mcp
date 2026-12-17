@@ -14,7 +14,7 @@
 | 3. Reading TypeScript | Yes (needed help understanding `!res.ok` on a 404) | |
 | 4. HTTP, JSON and APIs | Yes | |
 | 5. SQL basics | Yes | |
-| 6. Keeping secrets safe | Not yet | To read: 14.7, 17.8, F0, F1, F6 |
+| 6. Keeping secrets safe | Yes, after reading the book sections | 14.7, 17.8, F0, F1, F6 |
 | 7. Working with Claude in a project | Yes, free route (see below) | |
 
 ## Free route (zero cost)
@@ -26,4 +26,4 @@
 ## Reflection
 1. What I learned: Environment variables only stay in the terminal window where I set them, secrets never go in git, and an AI saying "it works" is not proof.
 2. What was hard and how I got past it: Node 25 was the wrong version, so I installed Node 24, and OpenCode created a file without asking until I set its permissions to ask.
-3. What I will learn next on my own: I will read the secrets sections (14.7, 17.8, F0, F1, F6) to pass Check 6, then start Step 01.
+3. What I will learn next on my own: I will start Step 01 and build my first MCP server on Cloudflare Workers, and practice keeping keys in .dev.vars.
